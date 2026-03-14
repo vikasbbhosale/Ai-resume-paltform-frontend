@@ -1,0 +1,82 @@
+/* ResumeFeedback Component Styles */
+.resume-feedback {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 24px;
+}
+
+.resume-feedback-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.resume-feedback-header h3 {
+  font-size: 24px;
+  color: #333;
+  margin: 0;
+}
+
+.resume-feedback-score {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.resume-feedback-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.resume-feedback-section h4 {
+  font-size: 18px;
+  color: #667eea;
+  margin-bottom: 12px;
+}
+
+.resume-feedback-section p {
+  color: #666;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.resume-feedback-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.resume-feedback-list li {
+  padding: 8px 0;
+  padding-left: 24px;
+  position: relative;
+  color: #666;
+  line-height: 1.6;
+}
+
+.resume-feedback-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #667eea;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .resume-feedback-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .resume-feedback-score {
+    font-size: 18px;
+  }
+}
+

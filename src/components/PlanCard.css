@@ -1,0 +1,135 @@
+/* PlanCard Component Styles */
+.plan-card {
+  background: white;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.plan-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.plan-card.current {
+  border: 2px solid #667eea;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.plan-card-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.plan-card-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.plan-card-name {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.plan-card-price {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px;
+}
+
+.plan-card-currency {
+  font-size: 20px;
+  color: #666;
+}
+
+.plan-card-amount {
+  font-size: 48px;
+  font-weight: bold;
+  color: #667eea;
+}
+
+.plan-card-period {
+  font-size: 16px;
+  color: #666;
+}
+
+.plan-card-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 32px 0;
+  flex-grow: 1;
+}
+
+.plan-card-feature {
+  padding: 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #666;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.plan-card-feature:last-child {
+  border-bottom: none;
+}
+
+.plan-card-check {
+  color: #28a745;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.plan-card-button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.plan-card-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.plan-card-button-current {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
+.plan-card-button-current:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .plan-card {
+    padding: 24px;
+  }
+
+  .plan-card-amount {
+    font-size: 36px;
+  }
+}
+

@@ -1,0 +1,88 @@
+/* ResumeAnalyzer Page Styles */
+.resume-analyzer-page {
+  min-height: 100vh;
+  padding: 40px 0;
+  background: #f5f7fa;
+}
+
+.resume-analyzer-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.resume-analyzer-header h1 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.resume-analyzer-header p {
+  font-size: 18px;
+  color: #666;
+}
+
+.resume-analyzer-form-card {
+  margin-bottom: 32px;
+}
+
+.resume-analyzer-form-card h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+.resume-analyzer-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.file-label {
+  display: block;
+  padding: 40px;
+  border: 2px dashed #667eea;
+  border-radius: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #f8f9fa;
+}
+
+.file-label:hover {
+  background: #f0f0f0;
+  border-color: #764ba2;
+}
+
+.file-label-text {
+  display: block;
+  color: #667eea;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.file-input {
+  display: none;
+}
+
+.file-hint {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #666;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .resume-analyzer-page {
+    padding: 24px 0;
+  }
+
+  .resume-analyzer-header h1 {
+    font-size: 28px;
+  }
+
+  .file-label {
+    padding: 32px 20px;
+  }
+}
+

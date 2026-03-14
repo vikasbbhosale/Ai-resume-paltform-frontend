@@ -1,0 +1,29 @@
+.welcome-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-image: url("https://www.shutterstock.com/image-vector/ai-technology-abstract-background-generative-600nw-2533557751.jpg");
+  background-repeat: no-repeat;
+    background-size: cover;
+}
+.welcome-header {
+  font-size: 3rem;
+  color: #7abab7;
+  margin-bottom: 1rem;
+}
+
+.welcome-button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #74b3c1;
+  border: none;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  text-decoration: none;
+}   
+.welcome-button:hover {
+  background-color: #f50707;
+}

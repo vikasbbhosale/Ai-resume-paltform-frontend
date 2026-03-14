@@ -1,0 +1,109 @@
+/* EnglishCoach Page Styles */
+.english-coach-page {
+  min-height: 100vh;
+  padding: 40px 0;
+  background: #f5f7fa;
+}
+
+.english-coach-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.english-coach-header h1 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.english-coach-header p {
+  font-size: 18px;
+  color: #666;
+}
+
+.english-coach-form-card {
+  margin-bottom: 32px;
+}
+
+.english-coach-form-card h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+.english-coach-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.browser-warning {
+  padding: 12px 16px;
+  background: #fff3cd;
+  border-left: 4px solid #ffc107;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.browser-warning p {
+  margin: 0;
+  color: #856404;
+  font-size: 14px;
+}
+
+.error-help {
+  margin-top: 12px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.error-help strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.error-help ol {
+  margin: 8px 0 0 20px;
+  padding: 0;
+  color: #fff;
+}
+
+.error-help li {
+  margin: 4px 0;
+  line-height: 1.6;
+}
+
+.english-coach-upgrade {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.english-coach-upgrade h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.english-coach-upgrade p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .english-coach-page {
+    padding: 24px 0;
+  }
+
+  .english-coach-header h1 {
+    font-size: 28px;
+  }
+}
+
